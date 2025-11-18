@@ -1,0 +1,174 @@
+/*  BODY & FORM */
+body {
+  font-family: 'Roboto Slab', serif;
+  height: 100vh;
+  display: flex;
+  background: linear-gradient(to top, #f9351c, #ffbe98);
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+}
+
+form {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  width: 500px;
+  box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.9);
+}
+
+/* INPUTS */
+input[type="text"],
+input[type="email"],
+input[type="password"],
+select,
+textarea {
+  margin-top: 0.7rem;
+  width: 100%;
+  padding: 8px;
+  border: 0px solid #ccc;
+  border-radius: 5px;
+  font-size: 1em;
+  background-color: #e8edee;
+}
+
+/* BUTTON */
+button {
+  width: 100%;
+  background-color: #143b6d;
+  border-radius: 5px;
+  color: white;
+  cursor: pointer;
+  border: 10px;
+  padding: 12px 0;
+  font-size: 20px;
+  margin-top: 5px;
+
+}
+
+/* FIELDSETS & LEGENDS */
+.filedset-class {
+  border: none;
+  border-top: 2px solid black;
+  padding-top: 10px;
+}
+
+.leg-class {
+  font-weight: bold;
+  font-size: 22px;
+  padding-right: 10px;
+}
+
+.numbers {
+  background-color: #143b6d;
+  color: white;
+  border-radius: 20px;
+  padding: 5px;
+  font-weight: 800;
+  margin-left: 10px;
+  font-size: 15px;
+}
+
+.italic-text {
+  font-style: italic;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/*  MAIN HEADER */
+.mainHeader {
+  margin-top: 0px;
+  color: #143b6d;
+  font-weight: 700;
+  font-size: 30px;
+  text-decoration: underline;
+  text-underline-offset: 10px;
+  text-shadow: 2px 2px 2px rgba(0, 0, 0, 0.3),
+    3px 3px 2px rgba(0, 0, 0, 0.1);
+}
+
+/*  RADIO GROUP  */
+.radio-group {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px 30px;
+  margin-top: 10px;
+  text-align: left;
+}
+
+.radio-group label {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  min-width: 120px;
+  cursor: pointer;
+}
+
+/*  RADIO BUTTONS  */
+
+
+.radio-group input[type="checkbox"]:checked {
+  background-color: #555;
+}
+
+input[type="radio"]:checked {
+  background-color: #143b6d;
+}
+
+input.circle-radio {
+  -webkit-appearance: radio;
+  -moz-appearance: radio;
+  appearance: radio;
+  width: auto;
+  height: auto;
+  border: initial;
+  background-color: initial;
+}
+
+/*  DROPDOWN / SELECT  */
+#contact-method {
+  padding: 8px;
+  border-radius: 8px;
+  border: none;
+  font-size: 1em;
+  margin-top: 10px;
+  cursor: pointer;
+  background-color: #e8edee;
+  color: #143b6d;
+}
+
+/* Keep options readable */
+#contact-method option {
+  background-color: rgba(105, 106, 104);
+  color: #e8edee;
+}
+
+.comment-title {
+  display: block;
+  /* ensure it behaves like a block */
+  margin-top: 20px;
+
+}
+
+.title-form {
+  margin-bottom: 0px;
+}
+
+#clear-btn {
+  width: 100%;
+  background-color: white;
+  color: red;
+  border: 2px solid #e8edee;
+  border-radius: 3px;
+  cursor: pointer;
+  padding: 12px 0;
+  font-size: 20px;
+  margin-top: 30px;
+  border-color: #ffdad5;
+  transition: background-color 0.5s ease, transform 0.2s ease;
+}
+
+#clear-btn:hover {
+  background-color: #fe3939;
+  color: white;
+}

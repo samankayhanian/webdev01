@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Day1 Assignment</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@400;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <script src="script.js"></script>
+  </head>
+  <body>
+    <form action="#" method="post">
+      <h2 class="mainHeader">Signup</h2>
+
+      <!-- ACCOUNT INFO  -->
+      <fieldset class="filedset-class">
+        <legend class="leg-class">
+          <span class="numbers">&nbsp&nbsp1&nbsp&nbsp</span> &nbspAccount Info
+        </legend>
+        <input
+          type="text"
+          id="name"
+          name="name"
+          placeholder="Full Name..."
+          required
+        />
+
+        <input
+          type="email"
+          id="email"
+          name="email"
+          placeholder="Email Address..."
+          required
+        />
+        <input
+          type="password"
+          id="password"
+          name="password"
+          placeholder="Password..."
+          required
+          pattern="^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[\W_]).{12,}$"
+        />
+        <label class="italic-text" for="info"
+          >Minumum 12 Characters.<br />Must include uppercase, lowercase, number
+          and symbol.</label
+        >
+      </fieldset>
+
+      <!-- DEV SKILLS  -->
+      <fieldset class="filedset-class">
+        <legend class="leg-class">
+          <span class="numbers">&nbsp&nbsp2&nbsp&nbsp</span> &nbspDev Skills
+        </legend>
+
+        <h3>Core Languages</h3>
+        <div class="radio-group">
+          <label
+            ><input type="checkbox" name="language[]" value="html" />
+            HTML</label
+          >
+          <label
+            ><input type="checkbox" name="language[]" value="css" /> CSS</label
+          >
+          <label
+            ><input type="checkbox" name="language[]" value="javascript" />
+            JavaScript</label
+          >
+          <label
+            ><input type="checkbox" name="language[]" value="python" />
+            Python</label
+          >
+          <label
+            ><input type="checkbox" name="language[]" value="java" />
+            Java</label
+          >
+          <label
+            ><input type="checkbox" name="language[]" value="csharp" />
+            C#</label
+          >
+        </div>
+
+        <!-- Libraries / Frameworks  -->
+        <h3>Libraries / Frameworks</h3>
+        <div class="radio-group">
+          <label
+            ><input type="checkbox" name="libraries" value="html" />
+            React</label
+          >
+          <label
+            ><input type="checkbox" name="libraries" value="css" />
+            Angular</label
+          >
+          <label
+            ><input type="checkbox" name="libraries" value="javascript" />
+            Vue.js</label
+          >
+        </div>
+        <h3>Dev Ops</h3>
+        <div class="radio-group">
+          <label
+            ><input type="checkbox" name="devops" value="html" /> GIT</label
+          >
+          <label
+            ><input type="checkbox" name="devops" value="css" /> Gulp</label
+          >
+          <label
+            ><input type="checkbox" name="devops" value="javascript" />
+            Docker</label
+          >
+        </div>
+      </fieldset>
+
+      <!-- EXPERIENCE  -->
+      <fieldset class="filedset-class">
+        <legend class="leg-class">
+          <span class="numbers">&nbsp&nbsp3&nbsp&nbsp</span> &nbspExperience
+        </legend>
+        <div class="radio-group">
+          <label
+            ><input
+              type="radio"
+              class="circle-radio"
+              name="experience"
+              value="junior"
+            />
+            Junior</label
+          >
+          <label
+            ><input
+              type="radio"
+              class="circle-radio"
+              name="experience"
+              value="mid"
+            />
+            Mid-level</label
+          >
+          <label
+            ><input
+              type="radio"
+              class="circle-radio"
+              name="experience"
+              value="senior"
+            />
+            Senior</label
+          >
+        </div>
+      </fieldset>
+
+      <!-- OTHER  -->
+      <fieldset class="filedset-class">
+        <legend class="leg-class">
+          <span class="numbers">&nbsp&nbsp4&nbsp&nbsp</span> &nbspOther
+        </legend>
+        <p class="title-form">How did you hear about us?</p>
+
+        <select id="contact-method" name="contact-method" required>
+          <option value="" disabled selected>Please Select...</option>
+
+          <optgroup label="Person">
+            <option value="Friend">Friend</option>
+            <option value="Family">Family</option>
+            <option value="Colleague">Colleague</option>
+          </optgroup>
+
+          <optgroup label="Media">
+            <option value="Internet">Internet</option>
+            <option value="Radio">Radio</option>
+            <option value="TV">TV</option>
+            <option value="Newspaper">Newspaper</option>
+          </optgroup>
+
+          <optgroup label="Other">
+            <option value="Magic">Magic</option>
+            <option value="Other...">Other...</option>
+          </optgroup>
+        </select>
+        <div id="magic-comments" style="display: none; margin-top: 10px">
+          <label for="magic-info" class="comment-title"
+            >Details, Please...</label
+          >
+          <textarea
+            id="magic-info"
+            name="magic-info"
+            rows="1"
+            placeholder="Do tell!"
+          ></textarea>
+        </div>
+        <div id="other-details" style="margin-top: 10px">
+          <label for="additional-info" class="comment-title">Comments</label>
+          <textarea
+            id="additional-info"
+            name="additional-info"
+            rows="7"
+          ></textarea>
+        </div>
+      </fieldset>
+      <button type="submit">Submit</button>
+      <button type="reset" id="clear-btn">Clear Form</button>
+    </form>
+  </body>
+</html>
